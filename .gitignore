@@ -221,3 +221,6 @@ __marimo__/
 
 *.png
 *.jpg
+
+# Local AI model weights
+/14_ai/model/**/*.safetensors
