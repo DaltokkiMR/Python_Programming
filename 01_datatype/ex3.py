@@ -25,7 +25,10 @@ print(bool([10]) )
 print(bool(0))
 print(bool(""))
 print(bool([]))
+print(bool({}))
 
+
+print("\n\n")
 
 
 # None 자료형

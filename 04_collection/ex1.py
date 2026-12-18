@@ -23,6 +23,8 @@ print(a)
 
 s = "python"
 print(list(s)) # list(iterable 객체)로 리스트 만들기 가능함.
+# print(list(s, "java")) 이렇듯, iterable 객체가 아닌 것이 들어오면 안 된다.
+print(list("java"))
 print(list(range(11))) # 이것 또한 iterable 객체인 range로 리스트를 만든 것임.
 print("\n\n")
 

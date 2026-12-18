@@ -6,7 +6,7 @@
 
 langs = ["c", "c++", "java", "python"]
 
-langs.append("go")                  # 끝에 추가
+langs.append(123)                  # 끝에 추가
 print(langs)
 
 langs.insert(2, "c#")               # 인덱스 2에 "c#" 추가
@@ -18,10 +18,10 @@ print(langs)
 langs.remove("c++")                 # "c++" 삭제 (첫번째 데이터만 삭제)
 print(langs)
 
-langs.pop(1)                        # 인덱스 1 삭제하고 값을 str 형식으로 반환함.
+langs.pop(1)                        # 인덱스 1 삭제하고 값을 str 형식으로 반환함. **주의!!! str 형식임!!!**
 print(langs)
 
-langs.pop()                         # 인덱스 생략 시 마지막 항목 삭제
+print(type(langs.pop()))                         # 인덱스 생략 시 마지막 항목 삭제
 print(langs)
 
 print(langs.index("python"))        # "python" 인덱스 찾기
@@ -34,6 +34,8 @@ print(langs)
 
 langs.sort(reverse=True)            # 내림차순 정렬 | in place sort : 원본 자체를 바꾼다
 print(langs)
+
+print(langs.count("python"))        # "python"의 개수 구하기
 
 langs.clear()                       # 모든 item 삭제
 print(langs)
@@ -50,6 +52,7 @@ ori = [1, 2, 3]
 result = ori.copy() # shallow copy
 result.append(10)
 print(ori, result) # 복사되었으므로 result를 바꿨지만 ori는 그대로임
+print(id(ori), id(result))
 
 # 얕은 복사(shallow copy) vs 깊은 복사(deep copy)
 ori = [[1, 2], [3, 4]]

@@ -4,6 +4,7 @@ import os
 
 # 이 파일이 있는 폴더 기준으로 경로 만들기
 print(__file__)
+print(os.path.abspath(__file__))
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 print(BASE_DIR)

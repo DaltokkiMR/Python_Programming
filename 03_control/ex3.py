@@ -20,8 +20,6 @@ for i in range(0, 11, 2):
 for i in range(5, 0, -1):
     print(i)
 
-
-
 # 1 ~ 10까지 합 출력
 tot = 0
 for i in range (1, 11):

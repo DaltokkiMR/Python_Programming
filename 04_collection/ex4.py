@@ -41,6 +41,8 @@ scores = (80, 90, 95)
 
 # (('국어', 80), ('수학', 90), ('영어', 95)) 출력하기
 print(tuple(zip(subjects, scores)))
+print(list(zip(subjects, scores)))
+print(zip(subjects, scores))
 print("\n\n")
 
 
@@ -62,7 +64,10 @@ print()
 
 # Generator는 순회가 끝나면 소진되며 끝남. 완전히 새로운 객체를 만들어야 다시 쓸 수 있다. deep/shallow copy해도 소진된 상태도 유지되기 때문에 똑같은 결과가 나온다.
 for i in gen:
-    print(i, end=" ")
+    print(i, end=" ") # 보다시피 아무것도 출력 안됨
+
+print("\n\n")
+
 # List Comprehension vs Generator 표현식
 a = [x for x in range(1, 11)]
 b = (x for x in range(1, 11))
